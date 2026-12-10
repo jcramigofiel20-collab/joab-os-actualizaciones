@@ -1,10 +1,9 @@
 {
-  "version": "0.8",
-  "titulo": "JOAB OS 0.8: instalable y con actualizaciones",
+  "version": "0.8.2",
+  "titulo": "Primera actualización de JOAB OS",
   "cambios": [
-    "Instalador de JOAB OS para usar el sistema en tu equipo",
-    "«Actualizar sistema»: las mejoras llegan solas a la barra",
-    "Menos uso del procesador en reposo y arranque más rápido",
-    "Modo ligero que también apaga efectos del compositor"
+    "Prueba del canal de actualizaciones: llega sola y se instala con un clic",
+    "El ícono «Instalar JOAB OS» ya se ve en el escritorio del modo Live",
+    "El instalador funciona en más tarjetas gráficas"
   ]
 }

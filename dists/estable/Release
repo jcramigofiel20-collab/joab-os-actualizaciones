@@ -1,20 +1,20 @@
 Architectures: amd64
 Codename: estable
 Components: main
-Date: Thu, 10 Dec 2026 14:41:02 +0000
+Date: Thu, 10 Dec 2026 15:54:19 +0000
 Description: Actualizaciones de JOAB OS
 Label: JOAB OS
 Origin: JOAB OS
 Suite: estable
 MD5Sum:
- 6d69d6919a735f2e04cc03da97c40186             2933 main/binary-amd64/Packages
- cbb429abc6710bfb05370718c4a9864b             1428 main/binary-amd64/Packages.gz
+ f02d5538c67ebfafcec4a7c62012b1c2             5866 main/binary-amd64/Packages
+ d303baae7fa7db3070cde9edd7c2dfcc             2016 main/binary-amd64/Packages.gz
 SHA1:
- ada48d1ca352f64375d340b0b6f7ffb817d7fc1d             2933 main/binary-amd64/Packages
- d383f0ad684bb727c9018d6cb46974982c6b5192             1428 main/binary-amd64/Packages.gz
+ 5543e3eb2634f29621083028468e8765b2310dd1             5866 main/binary-amd64/Packages
+ ab0cf92e4c99465e37669ce52cf6d441b030c376             2016 main/binary-amd64/Packages.gz
 SHA256:
- 50a7dab9babbfb3307adde91bc68e8ffc7493fa8a85638e4467744bc54f79713             2933 main/binary-amd64/Packages
- d81e6b1d8b7faa3b9e99054ad2c23eea14aaa29937df2a93119afd52729f0ceb             1428 main/binary-amd64/Packages.gz
+ 4f7d9e5672ce72616655aae588219ce50c1853ed795af2167590a25a5503f9a5             5866 main/binary-amd64/Packages
+ 9a91e2183b8012b673b63f98d6cfc2ab329324d33315468f577887b453f8e777             2016 main/binary-amd64/Packages.gz
 SHA512:
- 464f4f7de527371c0934a35ae80a71882da828f40ec46e7ed7ca1bbc0465051e25330eeeb5ed7f0c8026a452685a7a26d6bac68f80ee04c4076050845c632ebf             2933 main/binary-amd64/Packages
- 33ff030105b8704d0dc353609f6e5131abc67eee9b2e0137335714848e511478e8659cc59e4f3202908f0cccb5489919265fea437930ef29775a513ccc4e4181             1428 main/binary-amd64/Packages.gz
+ c0c9fb363a54fb5c63c8fdc54ad8ed264c6b93fb3ab069d70bd7286ae20a66b03b39c2138934adc06c02313779dc57eef7cf1c18ded4e7c8653e40427a1cd036             5866 main/binary-amd64/Packages
+ 80cd20d83cc39d1019deec0fec986085e05c214ceec6ca187ba8e104db87146074b23e9e0ffedc2d4a49db54a4dabc6e3d7393b7ce8d770a6d7d84ec4606e627             2016 main/binary-amd64/Packages.gz

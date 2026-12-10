@@ -16,6 +16,24 @@ Description: Aplicaciones de JOAB OS
  (rendimiento y procesos), Configuración, Calculadora, Visor de imágenes y
  Captura de pantalla, con ventanas de vidrio y la identidad de JOAB OS.
 
+Package: joab-apps
+Architecture: amd64
+Version: 0.8.2
+Priority: optional
+Section: utils
+Maintainer: JOAB OS <equipo@joabos.invalid>
+Depends: libc6, libgcc-s1, libqt6core6t64, libqt6dbus6, libqt6gui6, libqt6qml6, libqt6quick6, libstdc++6, qt6-wayland, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, fonts-inter, udisks2, polkitd, xdg-utils, network-manager, grim, slurp, qt6-image-formats-plugins
+Filename: pool/main/joab-apps_0.8.2_amd64.deb
+Size: 845440
+MD5sum: 1e5c8498c0918e256cef87ab47e783c6
+SHA1: b903279bef924016377ffcef473a95e9bef1572f
+SHA256: 37a1372181e21a331d320ad6c7e19ef08cdcdd549c813f5b4646be1229c9a90e
+SHA512: 78eca1bc09ac35c17fc89b10a14e04bf8f12fdb30495472920fea118d970c58d74c044952b7ad8c8cdafa1909db8ccd5141ca32342397766a75b647882c5172f
+Description: Aplicaciones de JOAB OS
+ JOAB Archivos (explorador con papelera y unidades USB), Monitor del sistema
+ (rendimiento y procesos), Configuración, Calculadora, Visor de imágenes y
+ Captura de pantalla, con ventanas de vidrio y la identidad de JOAB OS.
+
 Package: joab-os
 Architecture: all
 Version: 0.8.0
@@ -33,6 +51,23 @@ Description: JOAB OS - versión del sistema
  Metapaquete de JOAB OS: indica la versión instalada y arrastra las
  actualizaciones del escritorio y de las aplicaciones.
 
+Package: joab-os
+Architecture: all
+Version: 0.8.2
+Priority: optional
+Section: metapackages
+Maintainer: JOAB OS <equipo@joabos.invalid>
+Depends: joab-shell (>= 0.8.2), joab-apps (>= 0.8.2)
+Filename: pool/main/joab-os_0.8.2_all.deb
+Size: 1304
+MD5sum: 45f4ea3142a3e88da49e86bd46cade9e
+SHA1: 5cc70763aaf648051b1de6d05576ca559f5e1883
+SHA256: f4917b3bcf93b7e590196bf38dc0d9489f594fbc210a4f87ff6cca9d537ac6ff
+SHA512: 003060a9f25f1a25e42746735bbff520a30b27bf93ddb495d1afdf48bad47911951adab783595e3462100f84a7f81c7f3de4fec382e363870586a8a46bb1ad00
+Description: JOAB OS - versión del sistema
+ Metapaquete de JOAB OS: indica la versión instalada y arrastra las
+ actualizaciones del escritorio y de las aplicaciones.
+
 Package: joab-shell
 Architecture: amd64
 Version: 0.8.0
@@ -46,6 +81,24 @@ MD5sum: 0c08952cedc58e5cae4d7d0b518151d3
 SHA1: 99e568498b7a3d8dbb8b0fa61dcd7411ae44ebe8
 SHA256: 7cdbec576194c2dde295711682d40e519454dcfe3aae66ab3ed98898cac63a4c
 SHA512: 9c2f989cacfa5eae7bb1364a1e2d34ebc81648f8476e76e6f140b4bd9268521fdfe3589515b2ea678bf85d0c595be193a5e349c5d31eceecefa601ae3521300f
+Description: JOAB Shell - escritorio de JOAB OS
+ Barra inferior de vidrio, menú con buscador, paneles flotantes (bienvenida,
+ reloj y rendimiento, calendario, notas), notificaciones y bloqueo de pantalla,
+ en un solo proceso Qt 6 / QML sobre el protocolo layer-shell.
+
+Package: joab-shell
+Architecture: amd64
+Version: 0.8.2
+Priority: optional
+Section: x11
+Maintainer: JOAB OS <equipo@joabos.invalid>
+Depends: libc6, libgcc-s1, liblayershellqtinterface6, libqt6core6t64, libqt6dbus6, libqt6gui6, libqt6network6, libqt6qml6, libqt6quick6, libqt6waylandclient6, libstdc++6, libwayland-client0, qt6-wayland, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, fonts-inter, wireplumber, systemd, swaylock
+Filename: pool/main/joab-shell_0.8.2_amd64.deb
+Size: 354564
+MD5sum: ff3cf0334729ba27ed5fbfbff163ade3
+SHA1: 9093a9fc6e0c25588167adc0d0f6c1e3c4be55dc
+SHA256: 09863457139827ed1b4e653b1388f092968a76ec029ccecdee23a2811c6cb532
+SHA512: 4598c6fd3cc3f78eafec02b88d84f04d4555f5571215b51812b57d93c5dafc472c5c2eddf0576ff00a42bf8a20ddc55f1dd00272ba0950556752a91957893a34
 Description: JOAB Shell - escritorio de JOAB OS
  Barra inferior de vidrio, menú con buscador, paneles flotantes (bienvenida,
  reloj y rendimiento, calendario, notas), notificaciones y bloqueo de pantalla,
