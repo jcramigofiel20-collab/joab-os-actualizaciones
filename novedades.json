@@ -1,0 +1,10 @@
+{
+  "version": "0.8",
+  "titulo": "JOAB OS 0.8: instalable y con actualizaciones",
+  "cambios": [
+    "Instalador de JOAB OS para usar el sistema en tu equipo",
+    "«Actualizar sistema»: las mejoras llegan solas a la barra",
+    "Menos uso del procesador en reposo y arranque más rápido",
+    "Modo ligero que también apaga efectos del compositor"
+  ]
+}

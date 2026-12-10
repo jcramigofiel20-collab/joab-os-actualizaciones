@@ -1,0 +1,53 @@
+Package: joab-apps
+Architecture: amd64
+Version: 0.8.0
+Priority: optional
+Section: utils
+Maintainer: JOAB OS <equipo@joabos.invalid>
+Depends: libc6, libgcc-s1, libqt6core6t64, libqt6dbus6, libqt6gui6, libqt6qml6, libqt6quick6, libstdc++6, qt6-wayland, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, fonts-inter, udisks2, polkitd, xdg-utils, network-manager, grim, slurp, qt6-image-formats-plugins
+Filename: pool/main/joab-apps_0.8.0_amd64.deb
+Size: 847844
+MD5sum: 6ca36b9a92b6502c3d81841817711464
+SHA1: 65dbfeaf0de19017743e7863495ffb6cd2b2a5c3
+SHA256: 302fd085c542d94b76886482c80fc94e490b70283fbba0afaa6bc29c9752600f
+SHA512: 422d04b74760333f6ed116e6878d31dddb2a09d628eca3b756491a5b42a678234769b303de8251add9dd1f2b3174895604c9262b2a8f33a1e60847bd3818c3d0
+Description: Aplicaciones de JOAB OS
+ JOAB Archivos (explorador con papelera y unidades USB), Monitor del sistema
+ (rendimiento y procesos), Configuración, Calculadora, Visor de imágenes y
+ Captura de pantalla, con ventanas de vidrio y la identidad de JOAB OS.
+
+Package: joab-os
+Architecture: all
+Version: 0.8.0
+Priority: optional
+Section: metapackages
+Maintainer: JOAB OS <equipo@joabos.invalid>
+Depends: joab-shell (>= 0.8.0), joab-apps (>= 0.8.0)
+Filename: pool/main/joab-os_0.8.0_all.deb
+Size: 1304
+MD5sum: 829382d43709eec1d1c3969e08d769d4
+SHA1: 27c5dac6f6420c9c94c4a08593f08e68516194d6
+SHA256: c264d93567c72c6fcb2a264f0fca95f3498ac7e854db22dbef060b84a7ac4344
+SHA512: 9e3f877a78cd1820fed59afc8e9971e741ea10019503aafbd96e940b6dd5ba1ccd54ffa0016f312f3d410ebbcf414b55f6ca71ca19253e3a4648fb3f5c82300f
+Description: JOAB OS - versión del sistema
+ Metapaquete de JOAB OS: indica la versión instalada y arrastra las
+ actualizaciones del escritorio y de las aplicaciones.
+
+Package: joab-shell
+Architecture: amd64
+Version: 0.8.0
+Priority: optional
+Section: x11
+Maintainer: JOAB OS <equipo@joabos.invalid>
+Depends: libc6, libgcc-s1, liblayershellqtinterface6, libqt6core6t64, libqt6dbus6, libqt6gui6, libqt6network6, libqt6qml6, libqt6quick6, libqt6waylandclient6, libstdc++6, libwayland-client0, qt6-wayland, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, fonts-inter, wireplumber, systemd, swaylock
+Filename: pool/main/joab-shell_0.8.0_amd64.deb
+Size: 353296
+MD5sum: 0c08952cedc58e5cae4d7d0b518151d3
+SHA1: 99e568498b7a3d8dbb8b0fa61dcd7411ae44ebe8
+SHA256: 7cdbec576194c2dde295711682d40e519454dcfe3aae66ab3ed98898cac63a4c
+SHA512: 9c2f989cacfa5eae7bb1364a1e2d34ebc81648f8476e76e6f140b4bd9268521fdfe3589515b2ea678bf85d0c595be193a5e349c5d31eceecefa601ae3521300f
+Description: JOAB Shell - escritorio de JOAB OS
+ Barra inferior de vidrio, menú con buscador, paneles flotantes (bienvenida,
+ reloj y rendimiento, calendario, notas), notificaciones y bloqueo de pantalla,
+ en un solo proceso Qt 6 / QML sobre el protocolo layer-shell.
+
