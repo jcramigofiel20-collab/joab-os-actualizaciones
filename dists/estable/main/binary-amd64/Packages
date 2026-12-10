@@ -34,6 +34,24 @@ Description: Aplicaciones de JOAB OS
  (rendimiento y procesos), Configuración, Calculadora, Visor de imágenes y
  Captura de pantalla, con ventanas de vidrio y la identidad de JOAB OS.
 
+Package: joab-apps
+Architecture: amd64
+Version: 0.8.3
+Priority: optional
+Section: utils
+Maintainer: JOAB OS <equipo@joabos.invalid>
+Depends: libc6, libgcc-s1, libqt6core6t64, libqt6dbus6, libqt6gui6, libqt6qml6, libqt6quick6, libstdc++6, qt6-wayland, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, fonts-inter, udisks2, polkitd, xdg-utils, network-manager, grim, slurp, qt6-image-formats-plugins
+Filename: pool/main/joab-apps_0.8.3_amd64.deb
+Size: 847472
+MD5sum: de58435ffc0ca38d3f2d9b24d719a3eb
+SHA1: 9b122870b6155ab0e55e90ac5f8569e4d015e45c
+SHA256: 2aef7ff4071bfb58a7ea73454b55a570bb893b54759f528de7cefccd4c23e141
+SHA512: b8e76d085d8071bd4ffc51b9a4867a98fe1bbb2e3e50a68a8b9af0924407f429259f9485e43c3af1786f7125f47214284857436974f00ce869a57aead0afcd73
+Description: Aplicaciones de JOAB OS
+ JOAB Archivos (explorador con papelera y unidades USB), Monitor del sistema
+ (rendimiento y procesos), Configuración, Calculadora, Visor de imágenes y
+ Captura de pantalla, con ventanas de vidrio y la identidad de JOAB OS.
+
 Package: joab-os
 Architecture: all
 Version: 0.8.0
@@ -64,6 +82,23 @@ MD5sum: 45f4ea3142a3e88da49e86bd46cade9e
 SHA1: 5cc70763aaf648051b1de6d05576ca559f5e1883
 SHA256: f4917b3bcf93b7e590196bf38dc0d9489f594fbc210a4f87ff6cca9d537ac6ff
 SHA512: 003060a9f25f1a25e42746735bbff520a30b27bf93ddb495d1afdf48bad47911951adab783595e3462100f84a7f81c7f3de4fec382e363870586a8a46bb1ad00
+Description: JOAB OS - versión del sistema
+ Metapaquete de JOAB OS: indica la versión instalada y arrastra las
+ actualizaciones del escritorio y de las aplicaciones.
+
+Package: joab-os
+Architecture: all
+Version: 0.8.3
+Priority: optional
+Section: metapackages
+Maintainer: JOAB OS <equipo@joabos.invalid>
+Depends: joab-shell (>= 0.8.3), joab-apps (>= 0.8.3)
+Filename: pool/main/joab-os_0.8.3_all.deb
+Size: 1304
+MD5sum: 9dae63cc92f51e978aabbf041720ee75
+SHA1: 80041244834a126618778dd69a336ad9f136ba48
+SHA256: 0b7115b6745cfb80659150dc26768314680451fb03d991716af2fb645490e1fe
+SHA512: 0fb8f238cdb017dde3fff12246a07cc6bf3a3c9ed1bbec35e37963236e03f80d4017e97a64bbb052f33b235f8a132bb2f01bc44b7c0ba55110e0f62d1354d7ca
 Description: JOAB OS - versión del sistema
  Metapaquete de JOAB OS: indica la versión instalada y arrastra las
  actualizaciones del escritorio y de las aplicaciones.
@@ -99,6 +134,24 @@ MD5sum: ff3cf0334729ba27ed5fbfbff163ade3
 SHA1: 9093a9fc6e0c25588167adc0d0f6c1e3c4be55dc
 SHA256: 09863457139827ed1b4e653b1388f092968a76ec029ccecdee23a2811c6cb532
 SHA512: 4598c6fd3cc3f78eafec02b88d84f04d4555f5571215b51812b57d93c5dafc472c5c2eddf0576ff00a42bf8a20ddc55f1dd00272ba0950556752a91957893a34
+Description: JOAB Shell - escritorio de JOAB OS
+ Barra inferior de vidrio, menú con buscador, paneles flotantes (bienvenida,
+ reloj y rendimiento, calendario, notas), notificaciones y bloqueo de pantalla,
+ en un solo proceso Qt 6 / QML sobre el protocolo layer-shell.
+
+Package: joab-shell
+Architecture: amd64
+Version: 0.8.3
+Priority: optional
+Section: x11
+Maintainer: JOAB OS <equipo@joabos.invalid>
+Depends: libc6, libgcc-s1, liblayershellqtinterface6, libqt6core6t64, libqt6dbus6, libqt6gui6, libqt6network6, libqt6qml6, libqt6quick6, libqt6waylandclient6, libstdc++6, libwayland-client0, qt6-wayland, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, fonts-inter, wireplumber, systemd, swaylock
+Filename: pool/main/joab-shell_0.8.3_amd64.deb
+Size: 353852
+MD5sum: f5775bd2b992cd8ea73f3142d1a46617
+SHA1: c3ea69623618f611833383b49139fbd069327953
+SHA256: 16c89084895c17c41ff470bba281cbdf51dd2135ec1997cd872492ff617e4ecd
+SHA512: df360848a2a4bda0f08b113aeb67806e9d393d19aba30700df1a8524e42f6ece1bc00525ab3c90f69c601a97a5daf7cb2d721c3fd4dc9728ab5cc36547c58df4
 Description: JOAB Shell - escritorio de JOAB OS
  Barra inferior de vidrio, menú con buscador, paneles flotantes (bienvenida,
  reloj y rendimiento, calendario, notas), notificaciones y bloqueo de pantalla,

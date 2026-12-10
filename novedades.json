@@ -1,9 +1,7 @@
 {
-  "version": "0.8.2",
-  "titulo": "Primera actualización de JOAB OS",
+  "version": "0.8.3",
+  "titulo": "Correcciones menores",
   "cambios": [
-    "Prueba del canal de actualizaciones: llega sola y se instala con un clic",
-    "El ícono «Instalar JOAB OS» ya se ve en el escritorio del modo Live",
-    "El instalador funciona en más tarjetas gráficas"
+    "Configuración › Actualizaciones muestra la versión nueva apenas termina de actualizar"
   ]
 }

@@ -1,20 +1,20 @@
 Architectures: amd64
 Codename: estable
 Components: main
-Date: Thu, 10 Dec 2026 15:54:19 +0000
+Date: Thu, 10 Dec 2026 16:07:20 +0000
 Description: Actualizaciones de JOAB OS
 Label: JOAB OS
 Origin: JOAB OS
 Suite: estable
 MD5Sum:
- f02d5538c67ebfafcec4a7c62012b1c2             5866 main/binary-amd64/Packages
- d303baae7fa7db3070cde9edd7c2dfcc             2016 main/binary-amd64/Packages.gz
+ 3a2430573bf52e9ee42859ec267486fa             8799 main/binary-amd64/Packages
+ 9e3501dc63cbc2843357f807e1da737e             2590 main/binary-amd64/Packages.gz
 SHA1:
- 5543e3eb2634f29621083028468e8765b2310dd1             5866 main/binary-amd64/Packages
- ab0cf92e4c99465e37669ce52cf6d441b030c376             2016 main/binary-amd64/Packages.gz
+ c9c0f39ae753856f461296d9985e18196070e1bd             8799 main/binary-amd64/Packages
+ 1a98526990aa9db13371005165d21e3ef6f5e024             2590 main/binary-amd64/Packages.gz
 SHA256:
- 4f7d9e5672ce72616655aae588219ce50c1853ed795af2167590a25a5503f9a5             5866 main/binary-amd64/Packages
- 9a91e2183b8012b673b63f98d6cfc2ab329324d33315468f577887b453f8e777             2016 main/binary-amd64/Packages.gz
+ 9057583e524b358596e50035fb7bbabab60812fb34850296e4e161f801d490c7             8799 main/binary-amd64/Packages
+ 4d5f5ad9998316c029ae240efb9ac340970d332cd4b2b73752c7c93ca8886096             2590 main/binary-amd64/Packages.gz
 SHA512:
- c0c9fb363a54fb5c63c8fdc54ad8ed264c6b93fb3ab069d70bd7286ae20a66b03b39c2138934adc06c02313779dc57eef7cf1c18ded4e7c8653e40427a1cd036             5866 main/binary-amd64/Packages
- 80cd20d83cc39d1019deec0fec986085e05c214ceec6ca187ba8e104db87146074b23e9e0ffedc2d4a49db54a4dabc6e3d7393b7ce8d770a6d7d84ec4606e627             2016 main/binary-amd64/Packages.gz
+ 4b24df5f13796486959437c426d45ca84234dfd83bc02ba787f05116f2c11459d88061fdb79b2efffe0a8f31517e56a67266ff84f22cf74f84409b061227d25f             8799 main/binary-amd64/Packages
+ ea0d3f7bf51145e9cec1587cb26469dc7c9b19026695b9824897384165ae70874415c78ad12dff3cda2e01295c6e68d32a1489985f626c3f420f98b878fd505c             2590 main/binary-amd64/Packages.gz
